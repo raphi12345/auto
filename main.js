@@ -1,8 +1,9 @@
 var spielername =  prompt("Name eingeben: (unter 20 Buchstaben)")
-if (spielername === "") {
-    spielername = "Anonym"
+console.log(spielername)
+if (spielername === null) {
+    var spielername = "Anonym"
 }
-
+console.log(spielername)
 
 
 var streckenscale = 7.5
@@ -377,13 +378,13 @@ async function pbaktualisieren() {
 pbaktualisieren()
 
 async function pbsenden(time) {
-     await datenbank.from('bestzeiten').insert({
+     const { error} =  await datenbank.from('bestzeiten').insert({
        name: spielername,
        zeit_ms: time,
        track: streckenkey 
         
      })
-    
+    console.log("fehler beim senden", error)
     console.log(spielername, time, streckenkey)
 }
 
