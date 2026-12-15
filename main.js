@@ -1,4 +1,9 @@
 var spielername =  prompt("Name eingeben: (unter 20 Buchstaben)")
+if (spielername === "") {
+    spielername = "Anonym"
+}
+
+
 
 var streckenscale = 7.5
 var strassenbreite = 308

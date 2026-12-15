@@ -14,7 +14,8 @@ body {
   overflow: hidden;
   background: rgb(0, 0, 0);
   font-family: "f1";
-
+  color: white;
+  caret-color: transparent;
 }
 
 #alles {
@@ -47,8 +48,10 @@ canvas {
 }
 
 h1 {
-  position: absolute;
-  left: 50%;
+
+  font-size: 3em;
+  color: white;
+  text-align: center;
 }
 
 aside {
@@ -135,7 +138,7 @@ article {
   border-radius: 15px;
 }
 
-#zeit {
+#zeit, #speed {
   font-variant-numeric: tabular-nums;
 }
 
@@ -170,4 +173,48 @@ ol {
 
   scale: 0.35;
   z-index: 1;
+}
+#impressumbtn {
+  font-family: f1;
+  color: white;
+  right: 0.75%;
+  bottom: 1%;
+  height: 4vh;
+
+  position: absolute;
+  z-index: 1;
+  cursor: pointer;
+
+  border: 1px solid rgb(109, 109, 109);
+
+  border-radius: 15px;
+  background-color: rgb(49, 49, 49);
+}
+
+
+#zuruckbtn {
+    font-family: f1;
+  color: white;
+  left: 0.75%;
+  top: 1%;
+  height: 4vh;
+
+  position: absolute;
+  z-index: 1;
+  cursor: pointer;
+
+  border: 1px solid rgb(109, 109, 109);
+
+  border-radius: 15px;
+  background-color: rgb(49, 49, 49);
+}
+
+
+li {
+  line-height: 2;
+}
+
+a {
+
+  color: #549bf8;
 }
