@@ -2,14 +2,17 @@ name: Supabase wach halten
 
 on:
   schedule:
-    - cron: "0 12 */3 * *"   # alle 3 Tage um 12 Uhr (UTC)
+    - cron: "0 12 * * *"      # jeden Tag um 12 Uhr (UTC)
   workflow_dispatch:          # erlaubt manuelles Starten zum Testen
 
 jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - name: Datenbank abfragen
+      - name: Langsame Zeit eintragen
         run: |
-          curl -sf "https://kxpowbfwxmwpicwljjmh.supabase.co/rest/v1/bestzeiten?select=zeit_ms&limit=1" \
-            -H "apikey: sb_publishable_0GjGlY6KGa1-EOtetkGZqA_kbyIkpY9"
+          curl -sf -X POST "https://kxpowbfwxmwpicwljjmh.supabase.co/rest/v1/bestzeiten" \
+            -H "apikey: sb_publishable_0GjGlY6KGa1-EOtetkGZqA_kbyIkpY9" \
+            -H "Content-Type: application/json" \
+            -H "Prefer: return=minimal" \
+            -d '{"name": "Bot", "zeit_ms": 3590000, "track": "madring"}'
