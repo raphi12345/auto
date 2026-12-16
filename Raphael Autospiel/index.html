@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoSpiel Raphael</title>
+  <!-- 7Wg0ApA6twXLbArY -->
+  <link rel="stylesheet" href="style.css">
+  <script src="tracks.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body>
+
+
+    <button id="impressumbtn" onclick="location.href='unterpages/impressum.html'"> Impressum</button>
+
+    <div id="sidebar">
+
+      <h3 id="sidebaruberschrift">SIDEBAR</h3>
+      <button id="close"
+        onclick="document.getElementById('sidebar').style.display ='none'; neumalen();document.getElementById('spiel').style.left ='0%'">
+        x</button>
+        <p> Drücke "R" zum respawnen</p>
+      <h4>Streckenrekorde</h4>
+      
+      <ol>
+        <li id="1">/</li>
+        <li id="2">/</li>
+        <li id="3">/</li>
+      </ol>
+
+
+      <h4>Strecken</h4>
+      <div id="maps">
+        <article onclick="streckeladen('albert_park_circuit')">Albert Park Circuit</article>
+        <br>
+        <article onclick="streckeladen('suzuka_international_racing_course')">Suzuka International Racing Course</article>    <!-- *-->
+        <br>
+        <article onclick="streckeladen('shanghai_international_circuit')">Shanghai International Circuit</article>
+        <br>
+        <!-- <article onclick="streckeladen('miami_international_autodrome')">Miami International Autodrome</article> 
+        <br>
+        <article onclick="streckeladen('circuit_de_monaco')">Circuit de Monaco</article>
+        <br> 
+        <article onclick="streckeladen('circuit_gilles_villeneuve')">Circuit Gilles-Villeneuve</article> 
+        <br> -->
+        <article onclick="streckeladen('circuit_de_barcelona_catalunya')">Circuit de Barcelona-Catalunya</article>
+        <br>
+        <article onclick="streckeladen('red_bull_ring')">Red Bull Ring</article>
+        <br>
+        <article onclick="streckeladen('silverstone_circuit')">Silverstone Circuit</article>
+        <br>
+        <article onclick="streckeladen('hungaroring')">Hungaroring</article>
+        <br>
+        <article onclick="streckeladen('circuit_de_spa_francorchamps')">Circuit de Spa-Francorchamps</article>
+        <br>
+        <article onclick="streckeladen('circuit_zandvoort')">Circuit Zandvoort</article>
+        <br>
+        <article onclick="streckeladen('autodromo_nazionale_monza')">Autodromo Nazionale Monza</article>
+        <br>
+        <article onclick="streckeladen('madring')">Madring</article>
+        <br>
+        <!-- <article onclick="streckeladen('baku_city_circuit')">Baku City Circuit</article>
+        <br>
+        <article onclick="streckeladen('marina_bay_street_circuit')">Marina Bay Street Circuit</article>
+        <br> -->
+        <article onclick="streckeladen('circuit_of_the_americas')">Circuit of the Americas</article>
+        <br>
+        <article onclick="streckeladen('autodromo_hermanos_rodriguez')">Autodromo Hermanos Rodriguez</article>
+        <br>
+        <article onclick="streckeladen('autodromo_jose_carlos_pace')">Autodromo Jose Carlos Pace</article>
+        <br>
+        <article onclick="streckeladen('las_vegas_strip_circuit')">Las Vegas Strip Circuit</article>
+        <br>
+        <article onclick="streckeladen('lusail_international_circuit')">Lusail International Circuit</article>
+        <br>
+        <article onclick="streckeladen('sepang_international_circuit')">Sepang International Circuit</article>
+        <br>
+        <article onclick="streckeladen('yas_marina_circuit')">Yas Marina Circuit</article>
+      </div>
+
+    </div>
+      
+    <!-- <button id="open"
+      onclick="document.getElementById('sidebar').style.display ='flex'; neumalen();document.getElementById('spiel').style.left ='25%'">
+      
+    </button> -->
+    <img id="bild" onclick="document.getElementById('sidebar').style.display ='flex'; neumalen();document.getElementById('spiel').style.left ='25%'" src="sidebar.png">
+    <canvas id="spiel"></canvas>
+    <div id="hud">
+      <h4>STATS</h4>
+      <p id="zeit"></p>
+      <p id="speed"></p>
+      <p id="cp"></p>
+      <p id="pb"></p>
+      
+    </div>
+    <!-- <img id="auto" src="porscherot.png" alt="" srcset="" /> -->
+    <script type="module">
+      import prettyMs from 'https://esm.sh/pretty-ms';
+      window.prettyMs = prettyMs;
+
+    </script>
+
+
+    <script src="main.js" defer="">
+
+    </script>
+
+
+
+  </div>
+</body>
+
+</html>

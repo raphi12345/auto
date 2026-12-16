@@ -1,0 +1,3 @@
+Internetverbindung ist wegen Paketen und Datenbank benötigt.
+Falls etwas nicht funktioniert, ist die Seite auch bei https://raphi12345.github.io/auto/ gehostet.
+Es kann Probleme beim Firefox Browser geben, deshalb am Besten mit Chrome oder Edge nutzen.

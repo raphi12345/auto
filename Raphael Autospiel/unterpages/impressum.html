@@ -1,0 +1,47 @@
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impressum Raphael</title>
+
+  <link rel="stylesheet" href="../style.css">
+  <script src="quellen.js"></script>
+
+</head>
+
+<body style="overflow-x: hidden; overflow-y: auto;">
+<button id="zuruckbtn" onclick="location.href='../index.html'">Zurück</button>
+
+  <h1> <br>Impressum & Quellen</h1>
+<br>
+  <p style="text-align: center;font-size: 1.3em; "><i>RAPHAEL WINDERL</i> </p>
+<br>
+<div id="quellen" style="position: absolute;left: 27%;width: 60%;">
+<ul id="quellenlist">
+    
+
+</ul>
+</div>
+  <script>
+    var quellenarraz = quellen.split("\n")
+
+    for (var zeile of quellenarraz) {
+      console.log(zeile)
+      var neuli = document.createElement("li")
+      var link = document.createElement("a")
+      linkunotiz = zeile.split(" ")
+      console.log(linkunotiz)
+      link.href = linkunotiz[0]
+      link.target = "_blank"
+      link.innerHTML = linkunotiz[0]
+      neuli.appendChild(link)
+      if (linkunotiz.length > 1) { 
+      neuli.append(` ${linkunotiz[1]}`)
+      }
+      document.getElementById("quellenlist").appendChild(neuli)
+    }
+  </script>
+</body>
+
+</html>

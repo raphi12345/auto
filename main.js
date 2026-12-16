@@ -1,6 +1,6 @@
 var spielername =  prompt("Name eingeben: (unter 20 Buchstaben)")
 console.log(spielername)
-if (spielername === null) {
+if (spielername === null || spielername === "" ) {
     var spielername = "Anonym"
 }
 console.log(spielername)
@@ -232,12 +232,12 @@ function kamera() {
 // }
 
 document.addEventListener("keydown", (e) => {
-    gedruckt[e.key] = true;
+    gedruckt[e.code] = true;
     //console.log(e)
 });
 
 document.addEventListener("keyup", (e) => {
-    gedruckt[e.key] = false;
+    gedruckt[e.code] = false;
 });
 
 console.log("test");
@@ -245,10 +245,10 @@ console.log("test");
 
 
 function posbewegen() {
-    if ((gedruckt["w"] || gedruckt["ArrowUp"]) && geschwindigkeit < maxgeschwindigkeit) {
+    if ((gedruckt["KeyW"] || gedruckt["ArrowUp"]) && Math.abs(geschwindigkeit) < maxgeschwindigkeit) {
         geschwindigkeit += beschl
     }
-    if (gedruckt["s"] || gedruckt["ArrowDown"]) {
+    if (gedruckt["KeyS"] || gedruckt["ArrowDown"]) {
         geschwindigkeit -= bremsbeschl;
     }
 
@@ -266,10 +266,10 @@ function posbewegen() {
         else {
             lenkrichtung = -1
         }
-        if (gedruckt["d"] || gedruckt["ArrowRight"]) {
+        if (gedruckt["KeyD"] || gedruckt["ArrowRight"]) {
             richtungwinkel += lenkgeschw * lenkrichtung * Math.min(Math.abs(geschwindigkeit / 16), 1);
         }
-        if (gedruckt["a"] || gedruckt["ArrowLeft"]) {
+        if (gedruckt["KeyA"] || gedruckt["ArrowLeft"]) {
             richtungwinkel -= lenkgeschw * lenkrichtung * Math.min(Math.abs(geschwindigkeit / 16), 1);
         }
     }
@@ -338,12 +338,17 @@ function cpcheck() {
 }
 
 
+var datenbank = null
 
+try {
+    const { createClient } = window.supabase
+    console.log("supa")
+    datenbank = createClient("https://kxpowbfwxmwpicwljjmh.supabase.co", "sb_publishable_0GjGlY6KGa1-EOtetkGZqA_kbyIkpY9")
+    console.log(streckenkey)
+} catch (error) {
+    alert("Keine Internetverbindung")
+}
 
-const { createClient } = window.supabase
-console.log("supa")
-const datenbank = createClient("https://kxpowbfwxmwpicwljjmh.supabase.co", "sb_publishable_0GjGlY6KGa1-EOtetkGZqA_kbyIkpY9")
-console.log(streckenkey)
 
 
 // await datenbank.from('bestzeiten').insert({
@@ -483,7 +488,7 @@ function mainloop(zeit) {
         document.getElementById("pb").innerHTML = `Bestzeit: ${prettyMs(pb, { colonNotation: true })}`
     }
 
-    if (gedruckt["r"]) {
+    if (gedruckt["KeyR"]) {
         autospawn();
     }
 

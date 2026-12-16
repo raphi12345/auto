@@ -1,0 +1,220 @@
+@font-face {
+  font-family: f1;
+  src: url(schriftarten/Formula1-Regular_web_0.ttf);
+}
+
+@font-face {
+  font-family: f1;
+  src: url(schriftarten/Formula1-Bold_web_0.ttf);
+  font-weight: bold;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: rgb(0, 0, 0);
+  font-family: "f1";
+  color: white;
+  caret-color: transparent;
+}
+
+#alles {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+canvas {
+  position: relative;
+  display: block;
+  left: 25%;
+  z-index: 0;
+
+}
+
+#close {
+
+  text-align: right;
+  cursor: pointer;
+}
+
+#auto {
+  scale: 0.35;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 200px;
+  transform-origin: center;
+}
+
+h1 {
+
+  font-size: 3em;
+  color: white;
+  text-align: center;
+}
+
+aside {
+  position: absolute;
+}
+
+#sidebar {
+
+  text-align: center;
+  height: 100vh;
+  top: 0;
+  background-color: black;
+  width: 25%;
+  position: absolute;
+  color: white;
+  /* overflow: auto; */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 2;
+}
+
+#hud {
+
+  text-align: center;
+  /* min-height: 30%; */
+  top: 5%;
+  right: 1%;
+  background-color: rgba(0, 0, 0, 0.808);
+  width: 20%;
+  position: absolute;
+  color: white;
+  border-radius: 20px;
+
+}
+
+#open {
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+
+  color: white;
+  border: 1px solid rgb(109, 109, 109);
+  background-color: rgb(49, 49, 49);
+  border-radius: 15px;
+  z-index: 1;
+}
+
+article {
+  cursor: pointer;
+  align-content: center;
+  border: 1px solid rgb(109, 109, 109);
+  margin: auto;
+  width: 70%;
+  height: 40px;
+  border-radius: 15px;
+  background-color: rgb(49, 49, 49);
+}
+
+
+#baricon {
+  position: relative;
+}
+
+#maps {
+  flex: 1;
+  padding-bottom: 10px;
+  margin-right: 10px;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(109, 109, 109) black;
+}
+
+#close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  color: white;
+  border: 1px solid rgb(109, 109, 109);
+  background-color: rgb(49, 49, 49);
+  border-radius: 15px;
+}
+
+#zeit, #speed {
+  font-variant-numeric: tabular-nums;
+}
+
+ol {
+  margin-right: 12%;
+  margin-left: 12%;
+}
+
+.listname {
+
+  display: inline-block;
+  width: 8em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+  text-align: left;
+}
+
+.listzeit {
+  display: inline-block;
+  width: 6em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#bild {
+
+  cursor: pointer;
+  position: absolute;
+  top: -100px;
+  left: -90px;
+
+  scale: 0.35;
+  z-index: 1;
+}
+#impressumbtn {
+  font-family: f1;
+  color: white;
+  right: 0.75%;
+  bottom: 1%;
+  height: 4vh;
+
+  position: absolute;
+  z-index: 1;
+  cursor: pointer;
+
+  border: 1px solid rgb(109, 109, 109);
+
+  border-radius: 15px;
+  background-color: rgb(49, 49, 49);
+}
+
+
+#zuruckbtn {
+    font-family: f1;
+  color: white;
+  left: 0.75%;
+  top: 1%;
+  height: 4vh;
+
+  position: absolute;
+  z-index: 1;
+  cursor: pointer;
+
+  border: 1px solid rgb(109, 109, 109);
+
+  border-radius: 15px;
+  background-color: rgb(49, 49, 49);
+}
+
+
+li {
+  line-height: 2;
+}
+
+a {
+
+  color: #549bf8;
+}
